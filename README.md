@@ -10,7 +10,7 @@ GrADS 2.3 のソース（`gaddes.c` / `gaio.c` / `gautil.c` / `gaexpr.c`）の�
 
 ```julia
 using Pkg
-Pkg.add(url = "https://github.com/<ユーザー名>/GrADSDatasets.jl")
+Pkg.add(url = "https://github.com/hiroki-mac/GrADSDatasets.jl")
 ```
 
 手元で開発する場合は `Pkg.develop(path = "/path/to/GrADSDatasets")` を使います。
